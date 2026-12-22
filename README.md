@@ -1,4 +1,4 @@
-<div align="center"><img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" width="380" alt="Developer working at computer" /><br /><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=34&pause=1000&color=00D9C0&center=true&vCenter=true&width=700&lines=DEV_HANZORYU;Developer+%7C+Tech+Enthusiast;Building+Ideas+Into+Reality" alt="DEV_HANZORYU" /><br />Developer | Technology Enthusiast | Creative Thinker
+<div align="center"><img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" width="380" alt="Developer working at computer" /><br /><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&pause=1000&color=00D9C0&center=true&vCenter=true&width=700&lines=DEV_HANZORYU;Developer+%7C+Tech+Enthusiast;Building+Ideas+Into+Reality" alt="DEV_HANZORYU" /><br />Developer | Technology Enthusiast | Creative Thinker
 
 I enjoy building things, exploring technology, and turning ideas into real projects.
 
@@ -21,7 +21,9 @@ I enjoy building things, exploring technology, and turning ideas into real proje
 </a>
 <a href="https://discord.gg/ZdRbcA4J">
   <img src="https://img.shields.io/badge/Discord-111111?style=for-the-badge&logo=discord&logoColor=5865F2" />
-</a></div>---
+</a><br /><br />
+
+<img src="https://komarev.com/ghpvc/?username=yousehusseankamil-cloud&style=for-the-badge&color=00D9C0&label=PROFILE+VIEWS" alt="Profile Views" /></div>---
 
 About Me
 
@@ -39,7 +41,7 @@ I'm a developer who enjoys learning, experimenting, and creating digital experie
 
 Anime Universe
 
-<div align="center"><img src="https://media1.tenor.com/m/Us1AfC9ShJAAAAAd/sung-jin-woo-solo-leveling.gif" width="420" alt="Sung Jin-Woo - Solo Leveling" /><br />SUNG JIN-WOO
+<div align="center"><img src="https://media1.tenor.com/m/G-uqWQYqv1MAAAAd/sung-jin-woo-solo-leveling.gif" width="420" alt="Sung Jin-Woo - Solo Leveling" /><br />SUNG JIN-WOO
 
 Solo Leveling
 
@@ -49,7 +51,7 @@ The Shadow Monarch.
 
 My Coding Assistant
 
-<div align="center"><img src="https://media1.tenor.com/m/seYQVTk-QNsAAAAd/cat-typing.gif" width="300" alt="Cat typing on a keyboard" /><br />My little assistant is busy writing code...
+<div align="center"><img src="https://media1.tenor.com/m/Fm5hgI8ExssAAAAd/cat-typing.gif" width="300" alt="Cat typing on a keyboard" /><br />My little assistant is busy writing code...
 
 </div>---
 

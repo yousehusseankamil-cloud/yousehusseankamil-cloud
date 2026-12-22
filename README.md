@@ -1,4 +1,4 @@
-<div align="center"><img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" width="380" alt="Developer working at computer" /><br /><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=34&pause=1000&color=00D9C0&center=true&vCenter=true&width=700&lines=DEV_HANZORYU;Developer+%7C+Tech+Enthusiast;Building+Ideas+Into+Reality" alt="DEV_HANZORYU" /><br />Developer | Technology Enthusiast | Creative Thinker
+<div align="center"><img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" width="380" alt="Developer working at computer" /><br /><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=34&pause=1000&color=00D9C0&center=true&vCenter=true&width=700&lines=DEV_HANZORYU;Developer+%7C+Tech+Enthusiast;Building+Ideas+Into+Reality" alt="DEV_HANZORYU" /><br />Developer | Technology Enthusiast | Creative Thinker
 
 I enjoy building things, exploring technology, and turning ideas into real projects.
 
@@ -41,7 +41,7 @@ I'm a developer who enjoys learning, experimenting, and creating digital experie
 
 Anime Universe
 
-<div align="center"><img src="https://media1.tenor.com/m/G-uqWQYqv1MAAAAd/sung-jin-woo-solo-leveling.gif" width="420" alt="Sung Jin-Woo - Solo Leveling" /><br />SUNG JIN-WOO
+<div align="center"><img src="https://media1.tenor.com/m/Us1AfC9ShJAAAAAd/sung-jin-woo-solo-leveling.gif" width="420" alt="Sung Jin-Woo - Solo Leveling" /><br />SUNG JIN-WOO
 
 Solo Leveling
 
@@ -51,7 +51,7 @@ The Shadow Monarch.
 
 My Coding Assistant
 
-<div align="center"><img src="https://media1.tenor.com/m/JWbDJvZKYlUAAAAd/cat-anime.gif" width="300" alt="Animated cat" /><br />My little assistant is busy writing code...
+<div align="center"><img src="https://media1.tenor.com/m/seYQVTk-QNsAAAAd/cat-typing.gif" width="300" alt="Cat typing on a keyboard" /><br />My little assistant is busy writing code...
 
 </div>---
 

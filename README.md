@@ -41,11 +41,11 @@ I'm a developer who enjoys learning, experimenting, and creating digital experie
 
 Anime Universe
 
-<div align="center"><img src="https://media.giphy.com/media/DGsDLr9nyz2LkVgKFs/giphy.gif" width="420" alt="Gojo Satoru" /><br />GOJO SATORU
+<div align="center"><img src="https://media1.tenor.com/m/Us1AfC9ShJAAAAAd/sung-jin-woo-solo-leveling.gif" width="420" alt="Sung Jin-Woo - Solo Leveling" /><br />SUNG JIN-WOO
 
-Jujutsu Kaisen
+Solo Leveling
 
-"Throughout heaven and earth, I alone am the honored one."
+The Shadow Monarch.
 
 </div>---
 
